@@ -1,9 +1,17 @@
-## Updated on 2026.12.01
+## Updated on 2026.12.03
 
 ## SLAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning**|Namtae Kim et.al.|[2612.03881v1](http://arxiv.org/abs/2612.03881v1)|null|
+|**2026-12-01**|**RACE: Real-Time Adaptive Camera Calibration via Control Theory**|Hemant Kumar et.al.|[2612.02807v1](http://arxiv.org/abs/2612.02807v1)|null|
+|**2026-12-01**|**Metrically Biased, Visually Consistent: The Error Structure of Depth-Lifted Dynamic Points in Monocular-Inertial SLAM**|Marco Giberna et.al.|[2612.01853v1](http://arxiv.org/abs/2612.01853v1)|null|
+|**2026-12-01**|**Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection**|Mengya Xu et.al.|[2612.01506v1](http://arxiv.org/abs/2612.01506v1)|null|
+|**2026-12-01**|**PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes**|Sibaek Lee et.al.|[2612.01495v1](http://arxiv.org/abs/2612.01495v1)|null|
+|**2026-12-01**|**Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure**|Thomas Vreys et.al.|[2612.01307v1](http://arxiv.org/abs/2612.01307v1)|null|
+|**2026-12-01**|**WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads**|Hayoung Kang et.al.|[2612.00754v1](http://arxiv.org/abs/2612.00754v1)|null|
+|**2026-11-28**|**KV-SLAM: Real-Time SLAM via Flexible KV Caching**|Shuyuan Zhang et.al.|[2612.00050v1](http://arxiv.org/abs/2612.00050v1)|null|
 |**2026-11-25**|**GeoSCope: Grounded, Stable and Controllable Driving World Models**|Marius Kästingschäfer et.al.|[2611.41463v1](http://arxiv.org/abs/2611.41463v1)|null|
 |**2026-11-28**|**Double-Bounce Multi-Type Landmarks Batch Radio SLAM via MCMC and Graph-Based Optimization**|Zhibo Duan et.al.|[2611.38662v1](http://arxiv.org/abs/2611.38662v1)|null|
 |**2026-11-27**|**SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM**|Yingyu Wang et.al.|[2611.38137v1](http://arxiv.org/abs/2611.38137v1)|null|
@@ -1825,7 +1833,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-11-30**|**Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846v1](http://arxiv.org/abs/2611.41846v1)|null|
+|**2026-12-02**|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi et.al.|[2612.04261v1](http://arxiv.org/abs/2612.04261v1)|null|
+|**2026-12-01**|**Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**|Zhenyu Li et.al.|[2612.01396v1](http://arxiv.org/abs/2612.01396v1)|null|
+|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170v1](http://arxiv.org/abs/2612.01170v1)|null|
+|**2026-11-27**|**Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight**|Yusuf Günel et.al.|[2612.00042v1](http://arxiv.org/abs/2612.00042v1)|null|
+|**2026-12-01**|**Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846v2](http://arxiv.org/abs/2611.41846v2)|null|
 |**2026-11-28**|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour et.al.|[2611.39084v1](http://arxiv.org/abs/2611.39084v1)|null|
 |**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888v1](http://arxiv.org/abs/2611.37888v1)|null|
 |**2026-11-26**|**VGGT-$μ$: Lightweight Relative Pose Regression at Scale**|Ludvig Dillén et.al.|[2611.36151v1](http://arxiv.org/abs/2611.36151v1)|null|
@@ -2735,6 +2747,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372v1](http://arxiv.org/abs/2612.01372v1)|null|
 |**2026-11-26**|**BRIEF Parameter Analysis and the Colour Extension for Texture Classification**|Qinhao Wu et.al.|[2611.36688v1](http://arxiv.org/abs/2611.36688v1)|null|
 |**2026-11-26**|**HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance**|Fedor Zolotarev et.al.|[2611.36112v1](http://arxiv.org/abs/2611.36112v1)|null|
 |**2026-11-22**|**Separating Action Allocation from Image Matching in Visual Token Routing**|Chenxi Wang et.al.|[2611.29477v1](http://arxiv.org/abs/2611.29477v1)|null|
