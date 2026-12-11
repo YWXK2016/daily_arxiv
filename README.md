@@ -1,9 +1,17 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.11
 
 ## SLAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Quantised GBP: Information Theoretic Compression For Multi-Robot Communication**|Tom Yates et.al.|[2612.17096v1](http://arxiv.org/abs/2612.17096v1)|null|
+|**2026-12-09**|**SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM**|Chungjae Choe et.al.|[2612.14392v1](http://arxiv.org/abs/2612.14392v1)|null|
+|**2026-12-09**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Zetian Song et.al.|[2612.14377v1](http://arxiv.org/abs/2612.14377v1)|null|
+|**2026-12-08**|**Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data**|Jui-Te Huang et.al.|[2612.14077v1](http://arxiv.org/abs/2612.14077v1)|null|
+|**2026-12-08**|**C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots**|Sumin Hu et.al.|[2612.13812v1](http://arxiv.org/abs/2612.13812v1)|null|
+|**2026-12-08**|**AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes**|Nathan Shankar et.al.|[2612.13533v1](http://arxiv.org/abs/2612.13533v1)|null|
+|**2026-12-08**|**Journey Dataset: Connecting Scenes and Motion Along a 400km Walk**|Nedko Savov et.al.|[2612.12714v1](http://arxiv.org/abs/2612.12714v1)|null|
+|**2026-12-07**|**The Lunar Underground eXplorer (LUX) Mission Concept**|Gilly Elor et.al.|[2612.11968v1](http://arxiv.org/abs/2612.11968v1)|null|
 |**2026-12-07**|**FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery**|Ti Wang et.al.|[2612.11369v1](http://arxiv.org/abs/2612.11369v1)|null|
 |**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255v1](http://arxiv.org/abs/2612.11255v1)|null|
 |**2026-12-07**|**TSDF Surface Verification in Stereo SLAM**|Artemii Mavlitov et.al.|[2612.11133v1](http://arxiv.org/abs/2612.11133v1)|null|
@@ -1453,6 +1461,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Learning to find printed layers in concrete point clouds**|Honghui Du et.al.|[2612.14293v1](http://arxiv.org/abs/2612.14293v1)|null|
+|**2026-12-09**|**Geometric quality assessment of 3D-printed concrete using structure from motion point clouds**|Honghui Du et.al.|[2612.14292v1](http://arxiv.org/abs/2612.14292v1)|null|
 |**2026-12-07**|**Structure-from-Motion by Looping a Feedforward Transformer**|Linfei Pan et.al.|[2612.10865v1](http://arxiv.org/abs/2612.10865v1)|null|
 |**2026-12-07**|**ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar**|Simon Archieri et.al.|[2612.10819v1](http://arxiv.org/abs/2612.10819v1)|null|
 |**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905v1](http://arxiv.org/abs/2611.41905v1)|null|
@@ -1846,6 +1856,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425v1](http://arxiv.org/abs/2612.14425v1)|null|
 |**2026-12-06**|**CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking**|Jiawen Wen et.al.|[2612.09833v1](http://arxiv.org/abs/2612.09833v1)|null|
 |**2026-12-06**|**Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation**|Azwad Raza Chowdhury et.al.|[2612.09360v1](http://arxiv.org/abs/2612.09360v1)|null|
 |**2026-12-03**|**CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**|Haoren Zheng et.al.|[2612.05662v1](http://arxiv.org/abs/2612.05662v1)|null|
@@ -2448,6 +2459,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425v1](http://arxiv.org/abs/2612.14425v1)|null|
 |**2026-12-04**|**Learned Feature Insertion for Quantum Circuits**|Cecilia Silva da Costa Botelho et.al.|[2612.07554v1](http://arxiv.org/abs/2612.07554v1)|null|
 |**2026-11-26**|**Scene-aware Navigation with Spatial Memory**|Huanhang Hu et.al.|[2611.35914v1](http://arxiv.org/abs/2611.35914v1)|null|
 |**2026-11-24**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Jinlin Gan et.al.|[2611.27181v2](http://arxiv.org/abs/2611.27181v2)|null|
@@ -2765,6 +2777,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Match Ambiguity as a Pre-Render Warning of Panorama Stitching Failure on Retail Shelves**|Jaivardhan Biyani et.al.|[2612.14912v1](http://arxiv.org/abs/2612.14912v1)|null|
+|**2026-12-09**|**A Spatially Composable Visual Magnitude Direction Enables Causal Control of Quantity Decisions in Vision-Language Models**|Libo Long et.al.|[2612.14485v1](http://arxiv.org/abs/2612.14485v1)|null|
+|**2026-12-09**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496v2](http://arxiv.org/abs/2612.13496v2)|null|
 |**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372v1](http://arxiv.org/abs/2612.01372v1)|null|
 |**2026-11-26**|**BRIEF Parameter Analysis and the Colour Extension for Texture Classification**|Qinhao Wu et.al.|[2611.36688v1](http://arxiv.org/abs/2611.36688v1)|null|
 |**2026-11-26**|**HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance**|Fedor Zolotarev et.al.|[2611.36112v1](http://arxiv.org/abs/2611.36112v1)|null|
