@@ -1,9 +1,10 @@
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 
 ## SLAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885v1](http://arxiv.org/abs/2612.28885v1)|null|
 |**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667v1](http://arxiv.org/abs/2612.26667v1)|null|
 |**2026-12-16**|**ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration**|Zuoya Liu et.al.|[2612.26277v1](http://arxiv.org/abs/2612.26277v1)|null|
 |**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705v1](http://arxiv.org/abs/2612.25705v1)|null|
@@ -1472,6 +1473,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727v1](http://arxiv.org/abs/2612.27727v1)|null|
 |**2026-12-15**|**AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting**|Hairong Yin et.al.|[2612.25372v1](http://arxiv.org/abs/2612.25372v1)|null|
 |**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300v1](http://arxiv.org/abs/2612.22300v1)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375v1](http://arxiv.org/abs/2612.18375v1)|null|
@@ -1871,8 +1873,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172v1](http://arxiv.org/abs/2612.28172v1)|null|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099v1](http://arxiv.org/abs/2612.28099v1)|null|
 |**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890v1](http://arxiv.org/abs/2612.26890v1)|null|
-|**2026-12-15**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898v1](http://arxiv.org/abs/2612.23898v1)|null|
+|**2026-12-16**|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian et.al.|[2612.23898v2](http://arxiv.org/abs/2612.23898v2)|null|
 |**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983v1](http://arxiv.org/abs/2612.19983v1)|null|
 |**2026-12-12**|**Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting**|Zhaopeng Ma et.al.|[2612.19778v1](http://arxiv.org/abs/2612.19778v1)|null|
 |**2026-12-11**|**Uncertainty-Guided Path Planning for Robust Underwater Localization**|Zibin Lin et.al.|[2612.18633v1](http://arxiv.org/abs/2612.18633v1)|null|
