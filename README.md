@@ -1,9 +1,11 @@
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 
 ## SLAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778v1](http://arxiv.org/abs/2612.36778v1)|null|
+|**2026-12-22**|**Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions**|Mohamed Gallai et.al.|[2612.36775v1](http://arxiv.org/abs/2612.36775v1)|null|
 |**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Xudong Jiang et.al.|[2612.35478v1](http://arxiv.org/abs/2612.35478v1)|null|
 |**2026-12-21**|**RewriteSLAM: Rewriting Visual Memory for a Changing World**|Chang Sun et.al.|[2612.34614v1](http://arxiv.org/abs/2612.34614v1)|null|
 |**2026-12-21**|**Multipath-Based SLAM With Gated Cross-Base-Station Extrinsic Feedback**|Zhibo Duan et.al.|[2612.34506v1](http://arxiv.org/abs/2612.34506v1)|null|
@@ -1885,6 +1887,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846v1](http://arxiv.org/abs/2612.36846v1)|null|
 |**2026-12-20**|**UniCross: Unified Understanding and Generation across Satellite and Street Views**|Zhexiao Xiong et.al.|[2612.33724v1](http://arxiv.org/abs/2612.33724v1)|null|
 |**2026-12-20**|**MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement**|Wanhao Liu et.al.|[2612.32751v1](http://arxiv.org/abs/2612.32751v1)|null|
 |**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172v1](http://arxiv.org/abs/2612.28172v1)|null|
