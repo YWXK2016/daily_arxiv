@@ -1,9 +1,15 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 
 ## SLAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving**|Guoqing Chen et.al.|[2612.44390v1](http://arxiv.org/abs/2612.44390v1)|null|
+|**2026-12-28**|**EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid**|Junhang Wei et.al.|[2612.44148v1](http://arxiv.org/abs/2612.44148v1)|null|
+|**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588v1](http://arxiv.org/abs/2612.43588v1)|null|
+|**2026-12-25**|**DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping**|Xiaoyi Zhong et.al.|[2612.41852v1](http://arxiv.org/abs/2612.41852v1)|null|
+|**2026-12-25**|**HippoMapping: A Hippocampal-Inspired Cognitive Mapping**|Duc Pham et.al.|[2612.41645v1](http://arxiv.org/abs/2612.41645v1)|null|
+|**2026-12-25**|**Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory**|Marcus Abate et.al.|[2612.41628v1](http://arxiv.org/abs/2612.41628v1)|null|
 |**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154v1](http://arxiv.org/abs/2612.41154v1)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122v1](http://arxiv.org/abs/2612.41122v1)|null|
 |**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073v1](http://arxiv.org/abs/2612.41073v1)|null|
@@ -1490,6 +1496,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Inferring Purpose from Visual Gaze**|John K. Tsotsos et.al.|[2612.45369v1](http://arxiv.org/abs/2612.45369v1)|null|
+|**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186v1](http://arxiv.org/abs/2612.45186v1)|null|
 |**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154v1](http://arxiv.org/abs/2612.41154v1)|null|
 |**2026-12-20**|**Joint Global Camera Calibration and Gravity Refinement from Learned Priors**|Daniil Sinitsyn et.al.|[2612.33626v1](http://arxiv.org/abs/2612.33626v1)|null|
 |**2026-12-20**|**ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions**|Tianhan Xu et.al.|[2612.33552v1](http://arxiv.org/abs/2612.33552v1)|null|
@@ -1894,6 +1902,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997v1](http://arxiv.org/abs/2612.44997v1)|null|
+|**2026-12-27**|**Rule-Faithful Schema Filling for Subject-Aware Distractor Localization**|Cao-Tri Nguyen et.al.|[2612.43666v1](http://arxiv.org/abs/2612.43666v1)|null|
+|**2026-12-25**|**SLALOM: Streaming Localization And Long-term Object Mapping from Video**|Tom Fischer et.al.|[2612.42257v1](http://arxiv.org/abs/2612.42257v1)|null|
 |**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240v1](http://arxiv.org/abs/2612.38240v1)|null|
 |**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525v2](http://arxiv.org/abs/2612.37525v2)|null|
 |**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846v1](http://arxiv.org/abs/2612.36846v1)|null|
@@ -2509,6 +2520,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575v1](http://arxiv.org/abs/2612.44575v1)|null|
 |**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425v1](http://arxiv.org/abs/2612.14425v1)|null|
 |**2026-12-04**|**Learned Feature Insertion for Quantum Circuits**|Cecilia Silva da Costa Botelho et.al.|[2612.07554v1](http://arxiv.org/abs/2612.07554v1)|null|
 |**2026-11-26**|**Scene-aware Navigation with Spatial Memory**|Huanhang Hu et.al.|[2611.35914v1](http://arxiv.org/abs/2611.35914v1)|null|
