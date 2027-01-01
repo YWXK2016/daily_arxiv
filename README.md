@@ -1,9 +1,13 @@
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 
 ## SLAM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**I-Init: IMU-Only Initialization for Learning Inertial Odometry**|Weison Huang et.al.|[2612.51123v1](http://arxiv.org/abs/2612.51123v1)|null|
+|**2026-12-31**|**Heterogeneous Multi-Robot Air-Ground Collaborative SLAM**|Haichuan Li et.al.|[2612.50084v1](http://arxiv.org/abs/2612.50084v1)|null|
+|**2026-12-31**|**Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook**|Kuo-Liang Chung et.al.|[2612.49991v1](http://arxiv.org/abs/2612.49991v1)|null|
+|**2026-12-31**|**Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping**|Junlin Dai et.al.|[2612.49609v1](http://arxiv.org/abs/2612.49609v1)|null|
 |**2026-12-30**|**Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World**|Yuanyang Zhang et.al.|[2612.47963v1](http://arxiv.org/abs/2612.47963v1)|null|
 |**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195v1](http://arxiv.org/abs/2612.46195v1)|null|
 |**2026-12-29**|**OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM**|Lingtong Zhong et.al.|[2612.46086v1](http://arxiv.org/abs/2612.46086v1)|null|
@@ -1907,6 +1911,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching**|Leyang Wang et.al.|[2612.50547v1](http://arxiv.org/abs/2612.50547v1)|null|
+|**2026-12-31**|**Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization**|Xingyu Shao et.al.|[2612.50360v1](http://arxiv.org/abs/2612.50360v1)|null|
+|**2026-12-31**|**Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook**|Kuo-Liang Chung et.al.|[2612.49991v1](http://arxiv.org/abs/2612.49991v1)|null|
+|**2026-12-31**|**Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation**|Azwad Raza Chowdhury et.al.|[2612.49549v1](http://arxiv.org/abs/2612.49549v1)|null|
 |**2026-12-30**|**S$^2$VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060v1](http://arxiv.org/abs/2612.48060v1)|null|
 |**2026-12-30**|**From Events to Places: Learning to Localize with Events in RGB Maps**|Xingyu Shao et.al.|[2612.47977v1](http://arxiv.org/abs/2612.47977v1)|null|
 |**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997v1](http://arxiv.org/abs/2612.44997v1)|null|
@@ -2527,6 +2535,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation**|Heming Chang et.al.|[2612.49667v1](http://arxiv.org/abs/2612.49667v1)|null|
 |**2026-12-29**|**MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing**|Shang-Fu Chen et.al.|[2612.46454v1](http://arxiv.org/abs/2612.46454v1)|null|
 |**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575v1](http://arxiv.org/abs/2612.44575v1)|null|
 |**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425v1](http://arxiv.org/abs/2612.14425v1)|null|
@@ -2847,6 +2856,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**MatDuet: Agentic Procedural Material Extraction from Generative Video Models**|Chong Zeng et.al.|[2612.49288v1](http://arxiv.org/abs/2612.49288v1)|null|
 |**2026-12-30**|**S$^2$VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060v1](http://arxiv.org/abs/2612.48060v1)|null|
 |**2026-12-21**|**Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?**|Mousa Shaya et.al.|[2612.35309v1](http://arxiv.org/abs/2612.35309v1)|null|
 |**2026-12-21**|**A foundation model for label-efficient analysis of ocular surface images**|Meilu Zhu et.al.|[2612.33899v1](http://arxiv.org/abs/2612.33899v1)|null|
